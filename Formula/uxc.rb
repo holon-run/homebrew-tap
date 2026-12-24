@@ -2,23 +2,23 @@ class Uxc < Formula
   desc "Universal X-Protocol CLI"
   homepage "https://github.com/holon-run/uxc"
   license "MIT"
-  version "0.23.1"
+  version "0.24.0"
 
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/holon-run/uxc/releases/download/v0.23.1/uxc-v0.23.1-aarch64-apple-darwin.tar.gz"
-      sha256 "c56bab73f9f43d24a1896c0691817ab74f97e6e83bb0468625605713a9a04422"
+      url "https://github.com/holon-run/uxc/releases/download/v0.24.0/uxc-v0.24.0-aarch64-apple-darwin.tar.gz"
+      sha256 "1ed31a6f2b3dc3ae5fc039bcba620a314b7eace5aa303f760dc1339096f1e650"
     else
-      url "https://github.com/holon-run/uxc/releases/download/v0.23.1/uxc-v0.23.1-x86_64-apple-darwin.tar.gz"
-      sha256 "382f8ab1e3d8c5210beee84fd38dd9766649e91db8a2ede69c2483439b5374d8"
+      url "https://github.com/holon-run/uxc/releases/download/v0.24.0/uxc-v0.24.0-x86_64-apple-darwin.tar.gz"
+      sha256 "1faad214dd06006a089c34f85e92c218310d0eec26c02ef52bc4e6e606cb9c64"
     end
   elsif OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/holon-run/uxc/releases/download/v0.23.1/uxc-v0.23.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "03ab9c7dcf9f1c90ed53006751da24da6ad06abf64d2182bf60b1f7f456b4b2a"
+      url "https://github.com/holon-run/uxc/releases/download/v0.24.0/uxc-v0.24.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "9c4bfd67acb9b3bdb55f2803ac34fe997a742b43615f2f638061ffeb9077a641"
     else
-      url "https://github.com/holon-run/uxc/releases/download/v0.23.1/uxc-v0.23.1-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "f55fbe27fdbf76f7dafd6694cb3695f5b8908d1adde73d06ff12599d49ac06e2"
+      url "https://github.com/holon-run/uxc/releases/download/v0.24.0/uxc-v0.24.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "10097d7c234468b05e791875e76b02dffe2e21c215dd218c0ec818849297a68c"
     end
   end
 
