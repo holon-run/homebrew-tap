@@ -1,23 +1,23 @@
 class Holon < Formula
   desc "Headless, event-driven runtime for long-lived agents"
   homepage "https://github.com/holon-run/holon"
-  version "0.64.0"
+  version "0.65.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/holon-run/holon/releases/download/v0.64.0/holon-darwin-arm64.tar.gz"
-      sha256 "a04ddc14facdb65ffca475b3c13cf41f2e190b3af2e755463f80ae9bd2d3f3c5"
+      url "https://github.com/holon-run/holon/releases/download/v0.65.0/holon-darwin-arm64.tar.gz"
+      sha256 "b330cd627b9b913ede305a58e20a81677efb4c564de70c3056d2368bae2132ff"
     else
-      url "https://github.com/holon-run/holon/releases/download/v0.64.0/holon-darwin-amd64.tar.gz"
-      sha256 "f9a58f011053e9399669882ae456d33532d68243a48b2fa4c4d2df19c4403088"
+      url "https://github.com/holon-run/holon/releases/download/v0.65.0/holon-darwin-amd64.tar.gz"
+      sha256 "84435c8666530b735fe6de234f7b7e563a597a76d8dc5390a79c246355525d15"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/holon-run/holon/releases/download/v0.64.0/holon-linux-amd64.tar.gz"
-      sha256 "23abb47fe9f977fc7f4a9abad1d49ee45cd1ade14165dec00969c5f9ac0744cb"
+      url "https://github.com/holon-run/holon/releases/download/v0.65.0/holon-linux-amd64.tar.gz"
+      sha256 "74b57fa1e26314c5aad7e24476688b6771bddf94b62f6d28869875fad0a9bc52"
     else
       odie "Holon does not publish a Linux ARM64 binary yet"
     end
@@ -28,6 +28,6 @@ class Holon < Formula
   end
 
   test do
-    assert_match "0.64.0", shell_output("#{bin}/holon --version")
+    assert_match "0.65.0", shell_output("#{bin}/holon --version")
   end
 end
